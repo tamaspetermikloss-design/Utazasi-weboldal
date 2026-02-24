@@ -1,0 +1,21 @@
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+p {
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+body {
+    background-color: lavenderblush;
+}
+
+.card {
+    background-color: rgb(255, 232, 240);
+    border: 1px solid black;
+}
